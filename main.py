@@ -181,7 +181,7 @@ while running:
                 5
             )
 
-            # Mengecek tabrakan
+            # Mengecek tabrakannnnnnnnnn
             if bird_rect.colliderect(top_pipe):
                 game_over = True
 
@@ -211,7 +211,7 @@ while running:
 
     screen.blit(score_text, (20, 20))
 
-    # Tampilan Game Over
+    # Tampilan Game Overrrrrrrrr
     if game_over:
 
         over_text = font.render(
