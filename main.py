@@ -211,7 +211,7 @@ while running:
 
     screen.blit(score_text, (20, 20))
 
-    # Tampilan Game Overrrrrrrrr
+    # Tampilan Game Over
     if game_over:
 
         over_text = font.render(
